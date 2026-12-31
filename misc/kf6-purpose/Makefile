@@ -20,7 +20,7 @@ PKG_NOTE_implementation=	SonicDE
 
 LIB_DEPENDS=	libkaccounts6.so:net-im/kaccounts-integration
 
-+USES=		cmake gettext-tools gl gnome kde:6 pkgconfig qt:6 xorg
+USES=		cmake gettext-tools gl gnome kde:6 pkgconfig qt:6 xorg
 USE_GL=		opengl
 USE_GNOME=	intltool
 USE_KDE=	config coreaddons i18n itemmodels kcmutils kio kirigami2 \
