@@ -1,0 +1,3 @@
+Network service discovery using Zeroconf.
+
+This port packages sonic-frameworks-zeroconf for the SonicDE desktop.

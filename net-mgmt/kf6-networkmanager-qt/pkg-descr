@@ -1,0 +1,4 @@
+Qt wrapper for NetworkManager API.
+
+This port packages sonic-frameworks-networkmanager for the SonicDE
+desktop.

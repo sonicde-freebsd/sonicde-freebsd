@@ -1,0 +1,3 @@
+Qt wrapper around Polkit libraries.
+
+This port packages sonic-polkit for the SonicDE desktop.

@@ -1,0 +1,3 @@
+Cross-platform crypto API for Qt 6.
+
+This port packages sonic-crypto-library for the SonicDE desktop.

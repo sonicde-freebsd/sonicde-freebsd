@@ -1,0 +1,4 @@
+Integration of Qt application with KDE workspaces.
+
+This port packages sonic-frameworks-qt-integration for the SonicDE
+desktop.

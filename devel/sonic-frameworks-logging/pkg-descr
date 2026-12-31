@@ -1,0 +1,4 @@
+Logging library for SonicDE with per-program log files and journald
+support.
+
+This port packages sonic-frameworks-logging for the SonicDE desktop.

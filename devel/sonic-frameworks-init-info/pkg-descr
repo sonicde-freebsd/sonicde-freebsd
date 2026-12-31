@@ -1,0 +1,3 @@
+Runtime detection of the init system and seat manager for SonicDE.
+
+This port packages sonic-frameworks-init-info for the SonicDE desktop.

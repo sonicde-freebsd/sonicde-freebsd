@@ -1,0 +1,3 @@
+Plasma applet for audio volume management using PulseAudio.
+
+This port packages sonic-audio-applet-pulse for the SonicDE desktop.

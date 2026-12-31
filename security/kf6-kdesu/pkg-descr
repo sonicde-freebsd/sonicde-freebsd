@@ -1,0 +1,3 @@
+User interface for running shell commands with root privileges.
+
+This port packages sonic-frameworks-root-shell for the SonicDE desktop.

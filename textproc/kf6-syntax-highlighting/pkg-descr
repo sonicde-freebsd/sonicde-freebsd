@@ -1,0 +1,4 @@
+Syntax highlighting engine for Kate syntax definitions.
+
+This port packages sonic-frameworks-syntax-highlighting for the SonicDE
+desktop.

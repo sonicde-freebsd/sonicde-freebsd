@@ -1,0 +1,3 @@
+PAM Integration with KWallet - Unlock KWallet when you login.
+
+This port packages sonic-frameworks-keyring-pam for the SonicDE desktop.

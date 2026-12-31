@@ -1,0 +1,3 @@
+Daemon providing Global Keyboard Shortcut (Accelerator) functionality.
+
+This port packages sonic-keybind-daemon for the SonicDE desktop.

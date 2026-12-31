@@ -1,0 +1,3 @@
+D-Bus service performing user authentication.
+
+This port packages sonic-frameworks-sso for the SonicDE desktop.

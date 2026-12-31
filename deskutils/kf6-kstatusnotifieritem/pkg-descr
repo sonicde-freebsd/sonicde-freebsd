@@ -1,0 +1,4 @@
+Implementation of Status Notifier Items.
+
+This port packages sonic-frameworks-status-notification for the SonicDE
+desktop.

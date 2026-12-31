@@ -1,0 +1,3 @@
+Components relating to Flatpak 'pipewire' use in Plasma.
+
+This port packages sonic-pipewire for the SonicDE desktop.

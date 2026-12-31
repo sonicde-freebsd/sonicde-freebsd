@@ -1,0 +1,4 @@
+Library to retrieve information on the current status of computer
+hardware.
+
+This port packages sonic-system-monitor-library for the SonicDE desktop.

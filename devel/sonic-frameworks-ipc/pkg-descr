@@ -1,0 +1,4 @@
+Peer-to-peer inter-process communication over Unix domain sockets for
+SonicDE.
+
+This port packages sonic-frameworks-ipc for the SonicDE desktop.

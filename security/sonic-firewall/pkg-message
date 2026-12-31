@@ -1,0 +1,8 @@
+[
+{ type: install, message: <<EOM
+Review the current pf or ipfw configuration before enabling. Restart the service after upgrading to protocol version 2.
+To enable the service at boot, run
+  sysrc sonic_firewall_service_enable=YES
+EOM
+}
+]

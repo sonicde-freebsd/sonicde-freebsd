@@ -1,0 +1,3 @@
+Set of item models extending the Qt model-view framework.
+
+This port packages sonic-frameworks-data-models for the SonicDE desktop.

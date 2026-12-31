@@ -1,0 +1,8 @@
+[
+{ type: install, message: <<EOM
+The system tray needs the FreeBSD rtld fix fa848d4d0c03. Use a base system
+with this fix, such as FreeBSD 15.2. Start a new SonicDE X11 session after
+upgrading the window manager, desktop, workspace and polkit agent together.
+EOM
+}
+]

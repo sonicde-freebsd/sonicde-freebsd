@@ -1,0 +1,4 @@
+Interface for monitoring system sensors, process information and other
+system resources.
+
+This port packages sonic-system-monitor for the SonicDE desktop.

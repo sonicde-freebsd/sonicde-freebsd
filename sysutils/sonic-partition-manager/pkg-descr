@@ -1,0 +1,4 @@
+A SonicDE utility that allows you to manage disks, partitions, and file
+systems.
+
+This port packages sonic-partition-manager for the SonicDE desktop.

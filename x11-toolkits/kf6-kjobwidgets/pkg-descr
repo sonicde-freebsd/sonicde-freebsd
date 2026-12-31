@@ -1,0 +1,3 @@
+Widgets for showing progress of asynchronous jobs.
+
+This port packages sonic-frameworks-progress-ui for the SonicDE desktop.

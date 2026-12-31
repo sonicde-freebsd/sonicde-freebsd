@@ -1,0 +1,4 @@
+Desktop hardware abstraction.
+
+This port packages sonic-frameworks-device-integration for the SonicDE
+desktop.

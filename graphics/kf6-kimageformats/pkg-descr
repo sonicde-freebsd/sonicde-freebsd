@@ -1,0 +1,3 @@
+Plugins to allow QImage to support extra file formats.
+
+This port packages sonic-frameworks-image-formats for the SonicDE desktop.

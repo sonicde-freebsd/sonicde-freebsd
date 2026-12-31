@@ -1,0 +1,3 @@
+ssh-add helper that uses QtKeychain and KPasswordDialog.
+
+This port packages sonic-ssh-password-prompt for the SonicDE desktop.

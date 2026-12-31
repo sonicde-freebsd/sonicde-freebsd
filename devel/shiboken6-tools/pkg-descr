@@ -1,0 +1,3 @@
+Python binding generator for C++ libraries.
+
+This port packages sonic-pyside for the SonicDE desktop.

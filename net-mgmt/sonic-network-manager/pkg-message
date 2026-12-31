@@ -1,0 +1,8 @@
+[
+{ type: install, message: <<EOM
+This daemon owns the NetworkManager bus name. Check your existing network configuration first. Hotspots also require dnsmasq and suitable firewall rules.
+To enable the service at boot, run
+  sysrc sonic_network_daemon_enable=YES
+EOM
+}
+]

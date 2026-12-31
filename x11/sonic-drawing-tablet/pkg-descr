@@ -1,0 +1,4 @@
+GUI for Wacom Linux drivers that supports different button/pen layout
+profiles.
+
+This port packages sonic-drawing-tablet for the SonicDE desktop.

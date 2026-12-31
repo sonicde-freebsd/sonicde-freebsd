@@ -1,0 +1,4 @@
+Interfacing with pseudo terminal devices.
+
+This port packages sonic-frameworks-pseudo-terminal for the SonicDE
+desktop.

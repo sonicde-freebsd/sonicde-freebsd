@@ -1,0 +1,3 @@
+Graceful handling of application crashes.
+
+This port packages sonic-frameworks-crash-handler for the SonicDE desktop.
