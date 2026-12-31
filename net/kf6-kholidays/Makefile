@@ -23,7 +23,9 @@ USE_KDE=	ecm:build
 USE_QT=		base declarative tools:build
 
 LIB_DEPENDS+=	libSonicLogging.so:devel/sonic-frameworks-logging
-BUILD_DEPENDS+=	${LOCALBASE}/include/FlexLexer.h:textproc/flex
+BUILD_DEPENDS+=	${LOCALBASE}/include/flex/FlexLexer.h:textproc/flex
+
+CMAKE_ARGS+=	-DFLEX_INCLUDE_DIR=${LOCALBASE}/include/flex
 
 # Track the payload after manpage compression, before framework-owned files.
 _USES_stage+=	105:sonic-stage-dirs 855:sonic-plist
