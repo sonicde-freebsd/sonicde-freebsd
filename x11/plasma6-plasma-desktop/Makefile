@@ -19,7 +19,6 @@ PKG_NOTE_implementation=	SonicDE
 
 LIB_DEPENDS=	libcanberra.so:audio/libcanberra libicuuc.so:devel/icu \
 		libkaccounts6.so:net-im/kaccounts-integration \
-		liboauth2plugin.so:sysutils/signon-plugin-oauth2 \
 		libpackagekitqt6.so:ports-mgmt/packagekit-qt
 RUN_DEPENDS=	noto-emoji>0:x11-fonts/noto-emoji \
 		xdg-user-dir:devel/xdg-user-dirs
