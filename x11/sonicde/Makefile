@@ -1,9 +1,9 @@
-PORTNAME=	sonicde-meta
+PORTNAME=	sonicde
 DISTVERSION=	6.8
 CATEGORIES=	x11 kde
 
 MAINTAINER=	ports@FreeBSD.org
-COMMENT=	Meta package to install SonicDE, an X11-focused fork of KDE
+COMMENT=	SonicDE desktop environment (meta port)
 WWW=		https://github.com/Sonic-DE
 
 PKG_NOTES+=	implementation
