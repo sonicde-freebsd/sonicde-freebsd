@@ -1,6 +1,6 @@
 PORTNAME=	plasma-desktop
 DISTVERSION=	6.8.4
-PORTREVISION=	2
+PORTREVISION=	3
 CATEGORIES=	x11 kde
 PKGNAMEPREFIX=	plasma6-
 
@@ -65,7 +65,8 @@ LIB_DEPENDS+=	libSonicIpc.so:devel/sonic-frameworks-ipc \
 		libxkbcommon.so:x11/libxkbcommon
 USE_KDE+=	auth kded kscreenlocker
 USE_QT+=	shadertools
-USE_XORG+=	xcursor xi xkbfile xorg-server
+USE_XORG+=	xcursor xi xkbfile
+BUILD_DEPENDS+=	${LOCALBASE}/libdata/pkgconfig/xorg-server.pc:x11-servers/xorg-server
 OPTIONS_DEFAULT+=	SDL
 BUILD_DEPENDS+=	${LOCALBASE}/libdata/pkgconfig/xorg-libinput.pc:x11-drivers/xf86-input-libinput
 
