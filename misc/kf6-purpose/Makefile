@@ -18,9 +18,7 @@ GH_PROJECT=	sonic-frameworks-purpose
 PKG_NOTES+=	implementation
 PKG_NOTE_implementation=	SonicDE
 
-BUILD_DEPENDS=	accounts-qml-module>=0.7_5:sysutils/accounts-qml-module
 LIB_DEPENDS=	libkaccounts6.so:net-im/kaccounts-integration
-RUN_DEPENDS=	accounts-qml-module>=0.7_5:sysutils/accounts-qml-module
 
 USES=		cmake gettext-tools gl gnome kde:6 qt:6 xorg
 USE_GL=		opengl
