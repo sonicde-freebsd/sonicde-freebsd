@@ -18,11 +18,12 @@ GH_PROJECT=	sonic-frameworks-icon-themes
 PKG_NOTES+=	implementation
 PKG_NOTE_implementation=	SonicDE
 
-LIB_DEPENDS=	libxkbcommon.so:x11/libxkbcommon
+LIB_DEPENDS=	libKF6BreezeIcons.so:x11-themes/kf6-breeze-icons \
+		libxkbcommon.so:x11/libxkbcommon
 
 USES=		cmake gettext-tools gl kde:6 qt:6
 USE_GL=		opengl
-USE_KDE=	archive breeze-icons colorscheme config i18n widgetsaddons \
+USE_KDE=	archive colorscheme config i18n widgetsaddons \
 		ecm:build
 USE_QT=		base declarative svg tools:build
 
