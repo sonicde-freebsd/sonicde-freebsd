@@ -15,6 +15,8 @@ GH_PROJECT=	sonic-tv-interface
 PKG_NOTES+=	implementation
 PKG_NOTE_implementation=	SonicDE
 
+BUILD_DEPENDS=	${LOCALBASE}/include/linux/input-event-codes.h:devel/evdev-proto
+
 USES=		cmake gettext kde:6 pkgconfig qt:6
 USE_KDE=	ecm:build
 USE_QT=		base
