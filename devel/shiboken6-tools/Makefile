@@ -50,10 +50,10 @@ post-install-DOCS-on:
 	@${MKDIR} ${STAGEDIR}${DOCSDIR}/html
 	(cd ${BUILD_WRKSRC}/doc/html; ${COPYTREE_SHARE} . ${STAGEDIR}${DOCSDIR}/html)
 
-.include <bsd.port.mk>
-
 sonic-plist:
 	@cd ${STAGEDIR}${PREFIX} && ${FIND} . \( -type f -o -type l \) \
 		-print > ${WRKDIR}/sonic.files
 	@test -s ${WRKDIR}/sonic.files
 	@${SED} 's,^\./,,' ${WRKDIR}/sonic.files | LC_ALL=C ${SORT} >> ${TMPPLIST}
+
+.include <bsd.port.mk>

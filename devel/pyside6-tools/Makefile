@@ -56,10 +56,10 @@ post-install:
 # operation has finished.
 	@${MV} ${WRKDIR}/recipes ${STAGEDIR}${PREFIX}/${PYSIDE6_BINDIR_REL}/deploy_lib/android
 
-.include <bsd.port.mk>
-
 sonic-plist:
 	@cd ${STAGEDIR}${PREFIX} && ${FIND} . \( -type f -o -type l \) \
 		-print > ${WRKDIR}/sonic.files
 	@test -s ${WRKDIR}/sonic.files
 	@${SED} 's,^\./,,' ${WRKDIR}/sonic.files | LC_ALL=C ${SORT} >> ${TMPPLIST}
+
+.include <bsd.port.mk>

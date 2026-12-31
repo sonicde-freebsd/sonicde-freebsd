@@ -45,10 +45,10 @@ post-install:
 	${PYTHON_CMD} ${PYTHON_LIBDIR}/compileall.py -f -d ${PYTHONPREFIX_SITELIBDIR}/${PORTNAME} ${STAGEDIR}${PYTHONPREFIX_SITELIBDIR}/${PORTNAME}
 	${PYTHON_CMD} -O ${PYTHON_LIBDIR}/compileall.py -f -d ${PYTHONPREFIX_SITELIBDIR}/${PORTNAME} ${STAGEDIR}${PYTHONPREFIX_SITELIBDIR}/${PORTNAME}
 
-.include <bsd.port.mk>
-
 sonic-plist:
 	@cd ${STAGEDIR}${PREFIX} && ${FIND} . \( -type f -o -type l \) \
 		-print > ${WRKDIR}/sonic.files
 	@test -s ${WRKDIR}/sonic.files
 	@${SED} 's,^\./,,' ${WRKDIR}/sonic.files | LC_ALL=C ${SORT} >> ${TMPPLIST}
+
+.include <bsd.port.mk>

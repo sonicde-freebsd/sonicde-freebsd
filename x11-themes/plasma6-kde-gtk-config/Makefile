@@ -39,10 +39,10 @@ RUN_DEPENDS+=	plasma6-breeze-gtk>=6.8.4:x11-themes/plasma6-breeze-gtk
 # Track the payload after manpage compression, before framework-owned files.
 _USES_stage+=	855:sonic-plist
 
-.include <bsd.port.mk>
-
 sonic-plist:
 	@cd ${STAGEDIR}${PREFIX} && ${FIND} . \( -type f -o -type l \) \
 		-print > ${WRKDIR}/sonic.files
 	@test -s ${WRKDIR}/sonic.files
 	@${SED} 's,^\./,,' ${WRKDIR}/sonic.files | LC_ALL=C ${SORT} >> ${TMPPLIST}
+
+.include <bsd.port.mk>

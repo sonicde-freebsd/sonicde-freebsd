@@ -36,10 +36,10 @@ post-patch:
 # Looking for pnp.ids
 	@${REINPLACE_CMD} -e 's|/usr/local|${LOCALBASE}|' ${WRKSRC}/src/edid.cpp
 
-.include <bsd.port.mk>
-
 sonic-plist:
 	@cd ${STAGEDIR}${PREFIX} && ${FIND} . \( -type f -o -type l \) \
 		-print > ${WRKDIR}/sonic.files
 	@test -s ${WRKDIR}/sonic.files
 	@${SED} 's,^\./,,' ${WRKDIR}/sonic.files | LC_ALL=C ${SORT} >> ${TMPPLIST}
+
+.include <bsd.port.mk>

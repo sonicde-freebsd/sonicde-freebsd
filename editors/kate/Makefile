@@ -46,10 +46,10 @@ post-install:
 		${WRKSRC}/3rdparty/rbql/rbql-LICENSE ${FILESDIR}/NOTICES.txt \
 		${STAGEDIR}${PREFIX}/share/doc/sonic-text-editor/
 
-.include <bsd.port.mk>
-
 sonic-plist:
 	@cd ${STAGEDIR}${PREFIX} && ${FIND} . \( -type f -o -type l \) \
 		-print > ${WRKDIR}/sonic.files
 	@test -s ${WRKDIR}/sonic.files
 	@${SED} 's,^\./,,' ${WRKDIR}/sonic.files | LC_ALL=C ${SORT} >> ${TMPPLIST}
+
+.include <bsd.port.mk>

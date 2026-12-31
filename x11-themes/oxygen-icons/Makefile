@@ -29,10 +29,10 @@ _USES_stage+=	855:sonic-plist
 post-extract:
 	${RM} ${WRKSRC}/applets/22x22/.AI-SVG-icon-cleanup-instructions.md
 
-.include <bsd.port.mk>
-
 sonic-plist:
 	@cd ${STAGEDIR}${PREFIX} && ${FIND} . \( -type f -o -type l \) \
 		-print > ${WRKDIR}/sonic.files
 	@test -s ${WRKDIR}/sonic.files
 	@${SED} 's,^\./,,' ${WRKDIR}/sonic.files | LC_ALL=C ${SORT} >> ${TMPPLIST}
+
+.include <bsd.port.mk>
