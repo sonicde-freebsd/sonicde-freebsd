@@ -8,8 +8,7 @@ MAINTAINER=	ports@FreeBSD.org
 COMMENT=	Plugin-based library to create window decorations
 WWW=		https://github.com/Sonic-DE/sonic-decoration
 
-LICENSE=	GPLv2+ LGPL20+
-LICENSE_COMB=	multi
+LICENSE=	LGPL3
 
 USE_GITHUB=	yes
 GH_ACCOUNT=	Sonic-DE
