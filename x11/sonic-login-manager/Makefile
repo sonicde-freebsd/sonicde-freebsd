@@ -1,5 +1,6 @@
 PORTNAME=	sonic-login-manager
 DISTVERSION=	6.8.4
+PORTREVISION=	1
 CATEGORIES=	x11 kde
 
 MAINTAINER=	ports@FreeBSD.org
@@ -32,7 +33,6 @@ USE_XORG+=	xau
 CMAKE_ON+=	INSTALL_PAM_CONFIGURATION
 CMAKE_ARGS+=	-DPAM_OS_CONFIGURATION=freebsd
 BUILD_DEPENDS+=	Xorg:x11-servers/xorg-server
-RUN_DEPENDS+=	Xorg:x11-servers/xorg-server
 
 USE_KDE+=	archive coreaddons kdeclarative svg
 RUN_DEPENDS+=	sonic-silver>=6.8.4:x11-themes/sonic-silver
